@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1055285788768",
+    "project_id": "react-native-beta",
+    "storage_bucket": "react-native-beta.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1055285788768:android:6bf14ef15b18ecf9ddc305",
+        "android_client_info": {
+          "package_name": "com.beta"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCFdzHzxOUCT3EHbJaevfc7XBBBMrsHWog"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
